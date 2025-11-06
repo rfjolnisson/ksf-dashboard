@@ -1,0 +1,6346 @@
+{
+  "project": {
+    "expand": "description,lead,issueTypes,url,projectKeys,permissions,insight",
+    "self": "https://tauckdev.atlassian.net/rest/api/3/project/10578",
+    "id": "10578",
+    "key": "KSF",
+    "description": "",
+    "lead": {
+      "self": "https://tauckdev.atlassian.net/rest/api/3/user?accountId=557058:5ca96779-119e-4653-9322-c8237b1d60f8",
+      "accountId": "557058:5ca96779-119e-4653-9322-c8237b1d60f8",
+      "avatarUrls": {
+        "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/557058:5ca96779-119e-4653-9322-c8237b1d60f8/952857f0-4b70-44b4-871d-7bb0b3100a8a/48",
+        "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/557058:5ca96779-119e-4653-9322-c8237b1d60f8/952857f0-4b70-44b4-871d-7bb0b3100a8a/24",
+        "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/557058:5ca96779-119e-4653-9322-c8237b1d60f8/952857f0-4b70-44b4-871d-7bb0b3100a8a/16",
+        "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/557058:5ca96779-119e-4653-9322-c8237b1d60f8/952857f0-4b70-44b4-871d-7bb0b3100a8a/32"
+      },
+      "displayName": "Matt Imholt",
+      "active": true
+    },
+    "components": [],
+    "issueTypes": [
+      {
+        "self": "https://tauckdev.atlassian.net/rest/api/3/issuetype/10226",
+        "id": "10226",
+        "description": "An improvement or enhancement to an existing feature or task.",
+        "iconUrl": "https://tauckdev.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10310?size=medium",
+        "name": "Improvement",
+        "subtask": false,
+        "avatarId": 10310,
+        "hierarchyLevel": 0
+      },
+      {
+        "self": "https://tauckdev.atlassian.net/rest/api/3/issuetype/10101",
+        "id": "10101",
+        "description": "A task that needs to be done.",
+        "iconUrl": "https://tauckdev.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
+        "name": "Task",
+        "subtask": false,
+        "avatarId": 10318,
+        "hierarchyLevel": 0
+      },
+      {
+        "self": "https://tauckdev.atlassian.net/rest/api/3/issuetype/10102",
+        "id": "10102",
+        "description": "The sub-task of the issue",
+        "iconUrl": "https://tauckdev.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10316?size=medium",
+        "name": "Sub-task",
+        "subtask": true,
+        "avatarId": 10316,
+        "hierarchyLevel": -1
+      },
+      {
+        "self": "https://tauckdev.atlassian.net/rest/api/3/issuetype/10200",
+        "id": "10200",
+        "description": "A new feature of the product, which has yet to be developed.",
+        "iconUrl": "https://tauckdev.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10486?size=medium",
+        "name": "New Feature",
+        "subtask": false,
+        "avatarId": 10486,
+        "hierarchyLevel": 0
+      },
+      {
+        "self": "https://tauckdev.atlassian.net/rest/api/3/issuetype/10103",
+        "id": "10103",
+        "description": "A problem which impairs or prevents the functions of the product.",
+        "iconUrl": "https://tauckdev.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10303?size=medium",
+        "name": "Bug",
+        "subtask": false,
+        "avatarId": 10303,
+        "hierarchyLevel": 0
+      },
+      {
+        "self": "https://tauckdev.atlassian.net/rest/api/3/issuetype/10000",
+        "id": "10000",
+        "description": "A big user story that needs to be broken down. Created by JIRA Software - do not edit or delete.",
+        "iconUrl": "https://tauckdev.atlassian.net/images/icons/issuetypes/epic.svg",
+        "name": "Epic",
+        "subtask": false,
+        "hierarchyLevel": 1
+      }
+    ],
+    "assigneeType": "UNASSIGNED",
+    "versions": [],
+    "name": "KAPI SF Feedback",
+    "roles": {
+      "Administrators (migrated)": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10235",
+      "Producers": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10203",
+      "Service Desk Team": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10202",
+      "RSC Management": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10259",
+      "Administrators (migrated 2)": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10250",
+      "Service Desk Customers": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10201",
+      "Users": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10233",
+      "Users (migrated)": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10249",
+      "atlassian-addons-project-access": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10204",
+      "Developers": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10100",
+      "Administrators": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10002",
+      "Developers (migrated)": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10234",
+      "Creatives": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10200",
+      "Quality Assurance": "https://tauckdev.atlassian.net/rest/api/3/project/10578/role/10236"
+    },
+    "avatarUrls": {
+      "48x48": "https://tauckdev.atlassian.net/rest/api/3/universal_avatar/view/type/project/avatar/10506",
+      "24x24": "https://tauckdev.atlassian.net/rest/api/3/universal_avatar/view/type/project/avatar/10506?size=small",
+      "16x16": "https://tauckdev.atlassian.net/rest/api/3/universal_avatar/view/type/project/avatar/10506?size=xsmall",
+      "32x32": "https://tauckdev.atlassian.net/rest/api/3/universal_avatar/view/type/project/avatar/10506?size=medium"
+    },
+    "projectTypeKey": "software",
+    "simplified": false,
+    "style": "classic",
+    "isPrivate": false,
+    "properties": {}
+  },
+  "fields": [
+    {
+      "id": "statusCategory",
+      "key": "statusCategory",
+      "name": "Status Category",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "statusCategory"
+      ],
+      "schema": {
+        "type": "statusCategory",
+        "system": "statusCategory"
+      }
+    },
+    {
+      "id": "parent",
+      "key": "parent",
+      "name": "Parent",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "parent"
+      ]
+    },
+    {
+      "id": "resolution",
+      "key": "resolution",
+      "name": "Resolution",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "resolution"
+      ],
+      "schema": {
+        "type": "resolution",
+        "system": "resolution"
+      }
+    },
+    {
+      "id": "customfield_10751",
+      "key": "customfield_10751",
+      "name": "Teams",
+      "untranslatedName": "Teams",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10751]",
+        "Teams",
+        "Teams[Checkboxes]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10751
+      }
+    },
+    {
+      "id": "customfield_10752",
+      "key": "customfield_10752",
+      "name": "Impact score",
+      "untranslatedName": "Impact score",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10752]",
+        "Impact score",
+        "Impact score[Custom formula]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:formula",
+        "customId": 10752
+      }
+    },
+    {
+      "id": "customfield_10746",
+      "key": "customfield_10746",
+      "name": "Goal",
+      "untranslatedName": "Goal",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Goal[Checkboxes]",
+        "cf[10746]",
+        "Goal"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10746
+      }
+    },
+    {
+      "id": "customfield_10747",
+      "key": "customfield_10747",
+      "name": "Roadmap",
+      "untranslatedName": "Roadmap",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Roadmap[Dropdown]",
+        "Roadmap",
+        "cf[10747]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10747
+      }
+    },
+    {
+      "id": "customfield_10506",
+      "key": "customfield_10506",
+      "name": "Target Release",
+      "untranslatedName": "Target Release",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10506]",
+        "Target Release",
+        "Target Release[Dropdown]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10506
+      }
+    },
+    {
+      "id": "customfield_10869",
+      "key": "customfield_10869",
+      "name": "Requires Designs",
+      "untranslatedName": "Requires Designs",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Requires Designs[Checkbox]",
+        "Requires Designs",
+        "cf[10869]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10869
+      }
+    },
+    {
+      "id": "lastViewed",
+      "key": "lastViewed",
+      "name": "Last Viewed",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [
+        "lastViewed"
+      ],
+      "schema": {
+        "type": "datetime",
+        "system": "lastViewed"
+      }
+    },
+    {
+      "id": "customfield_10740",
+      "key": "customfield_10740",
+      "name": "Impact",
+      "untranslatedName": "Impact",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10740]",
+        "Impact",
+        "Impact[Rating]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10740
+      }
+    },
+    {
+      "id": "labels",
+      "key": "labels",
+      "name": "Labels",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "labels"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "string",
+        "system": "labels"
+      }
+    },
+    {
+      "id": "aggregatetimeoriginalestimate",
+      "key": "aggregatetimeoriginalestimate",
+      "name": "\u03a3 Original Estimate",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [],
+      "schema": {
+        "type": "number",
+        "system": "aggregatetimeoriginalestimate"
+      }
+    },
+    {
+      "id": "issuelinks",
+      "key": "issuelinks",
+      "name": "Linked Issues",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "issueLink",
+        "workItemLink"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "issuelinks",
+        "system": "issuelinks"
+      }
+    },
+    {
+      "id": "assignee",
+      "key": "assignee",
+      "name": "Assignee",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "assignee"
+      ],
+      "schema": {
+        "type": "user",
+        "system": "assignee"
+      }
+    },
+    {
+      "id": "components",
+      "key": "components",
+      "name": "Components",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "component"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "component",
+        "system": "components"
+      }
+    },
+    {
+      "id": "customfield_10290",
+      "key": "customfield_10290",
+      "name": "Design Document Updated",
+      "untranslatedName": "Design Document Updated",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10290]",
+        "Design Document Updated[Checkboxes]",
+        "Design Document Updated"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10290
+      }
+    },
+    {
+      "id": "customfield_10291",
+      "key": "customfield_10291",
+      "name": "Design Document Updates Completed",
+      "untranslatedName": "Design Document Updates Completed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10291]",
+        "Design Document Updates Completed[Dropdown]",
+        "Design Document Updates Completed"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10291
+      }
+    },
+    {
+      "id": "customfield_10292",
+      "key": "customfield_10292",
+      "name": "Test Cases Compiled",
+      "untranslatedName": "Test Cases Compiled",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Test Cases Compiled",
+        "Test Cases Compiled[Dropdown]",
+        "cf[10292]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10292
+      }
+    },
+    {
+      "id": "customfield_10293",
+      "key": "customfield_10293",
+      "name": "Deployment Checklist Updated",
+      "untranslatedName": "Deployment Checklist Updated",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Deployment Checklist Updated[Dropdown]",
+        "cf[10293]",
+        "Deployment Checklist Updated"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10293
+      }
+    },
+    {
+      "id": "customfield_10294",
+      "key": "customfield_10294",
+      "name": "Data Migration Checklist Updated",
+      "untranslatedName": "Data Migration Checklist Updated",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10294]",
+        "Data Migration Checklist Updated[Dropdown]",
+        "Data Migration Checklist Updated"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10294
+      }
+    },
+    {
+      "id": "customfield_10295",
+      "key": "customfield_10295",
+      "name": "Reviewed by the Business Analyst",
+      "untranslatedName": "Reviewed by the Business Analyst",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Reviewed by the Business Analyst",
+        "cf[10295]",
+        "Reviewed by the Business Analyst[Dropdown]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10295
+      }
+    },
+    {
+      "id": "customfield_10296",
+      "key": "customfield_10296",
+      "name": "Reviewed by Solution Architect",
+      "untranslatedName": "Reviewed by Solution Architect",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Reviewed by Solution Architect[Dropdown]",
+        "cf[10296]",
+        "Reviewed by Solution Architect"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10296
+      }
+    },
+    {
+      "id": "customfield_10298",
+      "key": "customfield_10298",
+      "name": "Acceptance Criteria",
+      "untranslatedName": "Acceptance Criteria",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10298]",
+        "Acceptance Criteria[Paragraph]",
+        "Acceptance Criteria"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10298
+      }
+    },
+    {
+      "id": "customfield_10299",
+      "key": "customfield_10299",
+      "name": "Code Reviewed",
+      "untranslatedName": "Code Reviewed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10299]",
+        "Code Reviewed",
+        "Code Reviewed[Dropdown]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10299
+      }
+    },
+    {
+      "id": "customfield_10841",
+      "key": "customfield_10841",
+      "name": "Insights",
+      "untranslatedName": "Insights",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10841]",
+        "Insights"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:count-insights",
+        "customId": 10841
+      }
+    },
+    {
+      "id": "customfield_10842",
+      "key": "customfield_10842",
+      "name": "Comments",
+      "untranslatedName": "Comments",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Comments",
+        "cf[10842]"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:count-issue-comments",
+        "customId": 10842
+      }
+    },
+    {
+      "id": "customfield_10843",
+      "key": "customfield_10843",
+      "name": "Linked items",
+      "untranslatedName": "Linked items",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10843]",
+        "Linked items"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:count-linked-issues",
+        "customId": 10843
+      }
+    },
+    {
+      "id": "customfield_10844",
+      "key": "customfield_10844",
+      "name": "Delivery progress",
+      "untranslatedName": "Delivery progress",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10844]",
+        "Delivery progress"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:delivery-progress",
+        "customId": 10844
+      }
+    },
+    {
+      "id": "customfield_10845",
+      "key": "customfield_10845",
+      "name": "Delivery status",
+      "untranslatedName": "Delivery status",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10845]",
+        "Delivery status"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:delivery-status",
+        "customId": 10845
+      }
+    },
+    {
+      "id": "customfield_10968",
+      "key": "customfield_10968",
+      "name": "Feature",
+      "untranslatedName": "Feature",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Feature",
+        "Feature[Dropdown]",
+        "cf[10968]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10968
+      }
+    },
+    {
+      "id": "customfield_10605",
+      "key": "customfield_10605",
+      "name": "Theme",
+      "untranslatedName": "Theme",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10605]",
+        "Theme",
+        "Theme[Checkboxes]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10605
+      }
+    },
+    {
+      "id": "subtasks",
+      "key": "subtasks",
+      "name": "Sub-tasks",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [
+        "subtasks"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "issuelinks",
+        "system": "subtasks"
+      }
+    },
+    {
+      "id": "customfield_10280",
+      "key": "customfield_10280",
+      "name": "Affected services",
+      "untranslatedName": "Affected services",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10280]",
+        "Affected services"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "service-entity-field",
+        "custom": "com.atlassian.jira.plugins.service-entity:service-entity-field-cftype",
+        "customId": 10280
+      }
+    },
+    {
+      "id": "customfield_10281",
+      "key": "customfield_10281",
+      "name": "Work category",
+      "untranslatedName": "Work category",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Work category",
+        "cf[10281]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugins.work-category-field:work-category-field-cftype",
+        "customId": 10281
+      }
+    },
+    {
+      "id": "customfield_10284",
+      "key": "customfield_10284",
+      "name": "Open forms",
+      "untranslatedName": "Open forms",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10284]",
+        "Open forms"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "com.atlassian.jira.plugins.proforma-managed-fields:forms-open-field-cftype",
+        "customId": 10284
+      }
+    },
+    {
+      "id": "reporter",
+      "key": "reporter",
+      "name": "Reporter",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "reporter"
+      ],
+      "schema": {
+        "type": "user",
+        "system": "reporter"
+      }
+    },
+    {
+      "id": "customfield_10285",
+      "key": "customfield_10285",
+      "name": "Submitted forms",
+      "untranslatedName": "Submitted forms",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10285]",
+        "Submitted forms"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "com.atlassian.jira.plugins.proforma-managed-fields:forms-submitted-field-cftype",
+        "customId": 10285
+      }
+    },
+    {
+      "id": "customfield_10286",
+      "key": "customfield_10286",
+      "name": "Locked forms",
+      "untranslatedName": "Locked forms",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10286]",
+        "Locked forms"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "com.atlassian.jira.plugins.proforma-managed-fields:forms-locked-field-cftype",
+        "customId": 10286
+      }
+    },
+    {
+      "id": "customfield_10287",
+      "key": "customfield_10287",
+      "name": "Total forms",
+      "untranslatedName": "Total forms",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10287]",
+        "Total forms"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "com.atlassian.jira.plugins.proforma-managed-fields:forms-total-field-cftype",
+        "customId": 10287
+      }
+    },
+    {
+      "id": "customfield_10288",
+      "key": "customfield_10288",
+      "name": "Status Checkboxes",
+      "untranslatedName": "Status Checkboxes",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Status Checkboxes[Checkboxes]",
+        "cf[10288]",
+        "Status Checkboxes"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10288
+      }
+    },
+    {
+      "id": "customfield_10289",
+      "key": "customfield_10289",
+      "name": "Story Groomed",
+      "untranslatedName": "Story Groomed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10289]",
+        "Story Groomed[Dropdown]",
+        "Story Groomed"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10157"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10289
+      }
+    },
+    {
+      "id": "customfield_10840",
+      "key": "customfield_10840",
+      "name": "Atlassian project status",
+      "untranslatedName": "Atlassian project status",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10840]",
+        "Atlassian project status"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:atlassian-project-status",
+        "customId": 10840
+      }
+    },
+    {
+      "id": "customfield_10836",
+      "key": "customfield_10836",
+      "name": "Idea archived",
+      "untranslatedName": "Idea archived",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10836]",
+        "Idea archived[Dropdown]",
+        "Idea archived"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10836
+      }
+    },
+    {
+      "id": "customfield_10837",
+      "key": "customfield_10837",
+      "name": "Idea archived by",
+      "untranslatedName": "Idea archived by",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10837]",
+        "Idea archived by",
+        "Idea archived by[People]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "user",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:people",
+        "customId": 10837,
+        "configuration": {
+          "isMulti": true
+        }
+      }
+    },
+    {
+      "id": "customfield_10838",
+      "key": "customfield_10838",
+      "name": "Idea archived on",
+      "untranslatedName": "Idea archived on",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Idea archived on[Time stamp]",
+        "Idea archived on",
+        "cf[10838]"
+      ],
+      "schema": {
+        "type": "datetime",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datetime",
+        "customId": 10838
+      }
+    },
+    {
+      "id": "progress",
+      "key": "progress",
+      "name": "Progress",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [
+        "progress"
+      ],
+      "schema": {
+        "type": "progress",
+        "system": "progress"
+      }
+    },
+    {
+      "id": "customfield_10839",
+      "key": "customfield_10839",
+      "name": "Atlassian project",
+      "untranslatedName": "Atlassian project",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10839]",
+        "Atlassian project"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:atlassian-project",
+        "customId": 10839
+      }
+    },
+    {
+      "id": "votes",
+      "key": "votes",
+      "name": "Votes",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [
+        "votes"
+      ],
+      "schema": {
+        "type": "votes",
+        "system": "votes"
+      }
+    },
+    {
+      "id": "worklog",
+      "key": "worklog",
+      "name": "Log Work",
+      "custom": false,
+      "orderable": true,
+      "navigable": false,
+      "searchable": true,
+      "clauseNames": [],
+      "schema": {
+        "type": "array",
+        "items": "worklog",
+        "system": "worklog"
+      }
+    },
+    {
+      "id": "issuetype",
+      "key": "issuetype",
+      "name": "Issue Type",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "issuetype",
+        "type",
+        "worktype"
+      ],
+      "schema": {
+        "type": "issuetype",
+        "system": "issuetype"
+      }
+    },
+    {
+      "id": "customfield_10390",
+      "key": "customfield_10390",
+      "name": "Customer segments",
+      "untranslatedName": "Customer segments",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Customer segments[Checkboxes]",
+        "Customer segments",
+        "cf[10390]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10390
+      }
+    },
+    {
+      "id": "customfield_10391",
+      "key": "customfield_10391",
+      "name": "Spec ready",
+      "untranslatedName": "Spec ready",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Spec ready[Checkbox]",
+        "cf[10391]",
+        "Spec ready"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10391
+      }
+    },
+    {
+      "id": "customfield_10270",
+      "key": "customfield_10270",
+      "name": "Departments Affected",
+      "untranslatedName": "Departments Affected",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Departments Affected[Checkboxes]",
+        "cf[10270]",
+        "Departments Affected"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10270
+      }
+    },
+    {
+      "id": "customfield_10392",
+      "key": "customfield_10392",
+      "name": "Designs ready",
+      "untranslatedName": "Designs ready",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Designs ready[Checkbox]",
+        "cf[10392]",
+        "Designs ready"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10392
+      }
+    },
+    {
+      "id": "customfield_10271",
+      "key": "customfield_10271",
+      "name": "Project",
+      "untranslatedName": "Project",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Project[Labels]",
+        "cf[10271]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:labels",
+        "customId": 10271
+      }
+    },
+    {
+      "id": "customfield_10272",
+      "key": "customfield_10272",
+      "name": "Primary System",
+      "untranslatedName": "Primary System",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10272]",
+        "Primary System",
+        "Primary System[Dropdown]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10272
+      }
+    },
+    {
+      "id": "customfield_10393",
+      "key": "customfield_10393",
+      "name": "Project start",
+      "untranslatedName": "Project start",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10393]",
+        "Project start[Interval]",
+        "Project start"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10393
+      }
+    },
+    {
+      "id": "project",
+      "key": "project",
+      "name": "Project",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "project"
+      ],
+      "schema": {
+        "type": "project",
+        "system": "project"
+      }
+    },
+    {
+      "id": "customfield_10273",
+      "key": "customfield_10273",
+      "name": "Outage Type",
+      "untranslatedName": "Outage Type",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10273]",
+        "Outage Type[Dropdown]",
+        "Outage Type"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10273
+      }
+    },
+    {
+      "id": "customfield_10394",
+      "key": "customfield_10394",
+      "name": "Project target",
+      "untranslatedName": "Project target",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Project target[Interval]",
+        "cf[10394]",
+        "Project target"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10394
+      }
+    },
+    {
+      "id": "customfield_10395",
+      "key": "customfield_10395",
+      "name": "Category",
+      "untranslatedName": "Category",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Category[Dropdown]",
+        "cf[10395]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10395
+      }
+    },
+    {
+      "id": "customfield_10274",
+      "key": "customfield_10274",
+      "name": "Fix Version/s:",
+      "untranslatedName": "Fix Version/s:",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Fix Version/s:",
+        "Fix Version/s:[Labels]",
+        "cf[10274]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:labels",
+        "customId": 10274
+      }
+    },
+    {
+      "id": "customfield_10396",
+      "key": "customfield_10396",
+      "name": "Value",
+      "untranslatedName": "Value",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Value",
+        "Value[Rating]",
+        "cf[10396]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10396
+      }
+    },
+    {
+      "id": "customfield_10275",
+      "key": "customfield_10275",
+      "name": "External issue ID",
+      "untranslatedName": "External issue ID",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "External issue ID",
+        "External issue ID[Short text]",
+        "cf[10275]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10275
+      }
+    },
+    {
+      "id": "customfield_10397",
+      "key": "customfield_10397",
+      "name": "Effort",
+      "untranslatedName": "Effort",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10397]",
+        "Effort[Rating]",
+        "Effort"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10397
+      }
+    },
+    {
+      "id": "customfield_10276",
+      "key": "customfield_10276",
+      "name": "Responders",
+      "untranslatedName": "Responders",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [],
+      "schema": {
+        "type": "array",
+        "items": "string",
+        "custom": "com.atlassian.jira.modules.servicemanagement.responders-entity:responders-entity-field-cftype",
+        "customId": 10276
+      }
+    },
+    {
+      "id": "customfield_10398",
+      "key": "customfield_10398",
+      "name": "Idea short description",
+      "untranslatedName": "Idea short description",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Idea short description",
+        "cf[10398]",
+        "Idea short description[Short text]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10398
+      }
+    },
+    {
+      "id": "customfield_10399",
+      "key": "customfield_10399",
+      "name": "Confidence",
+      "untranslatedName": "Confidence",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Confidence",
+        "Confidence[Slider]",
+        "cf[10399]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:slider",
+        "customId": 10399
+      }
+    },
+    {
+      "id": "customfield_10279",
+      "key": "customfield_10279",
+      "name": "Approver groups",
+      "untranslatedName": "Approver groups",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Approver groups[Group Picker (multiple groups)]",
+        "Approver groups",
+        "cf[10279]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "group",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multigrouppicker",
+        "customId": 10279
+      }
+    },
+    {
+      "id": "resolutiondate",
+      "key": "resolutiondate",
+      "name": "Resolved",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "resolutiondate",
+        "resolved"
+      ],
+      "schema": {
+        "type": "datetime",
+        "system": "resolutiondate"
+      }
+    },
+    {
+      "id": "customfield_10704",
+      "key": "customfield_10704",
+      "name": "Cycle Start",
+      "untranslatedName": "Cycle Start",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Cycle Start[Interval]",
+        "cf[10704]",
+        "Cycle Start"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10704
+      }
+    },
+    {
+      "id": "customfield_10705",
+      "key": "customfield_10705",
+      "name": "Cycle End",
+      "untranslatedName": "Cycle End",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10705]",
+        "Cycle End[Interval]",
+        "Cycle End"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10705
+      }
+    },
+    {
+      "id": "watches",
+      "key": "watches",
+      "name": "Watchers",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [
+        "watchers"
+      ],
+      "schema": {
+        "type": "watches",
+        "system": "watches"
+      }
+    },
+    {
+      "id": "customfield_10261",
+      "key": "customfield_10261",
+      "name": "Business Value",
+      "untranslatedName": "Business Value",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10261]",
+        "Business Value",
+        "Business Value[Number]"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+        "customId": 10261
+      }
+    },
+    {
+      "id": "customfield_10383",
+      "key": "customfield_10383",
+      "name": "Goal",
+      "untranslatedName": "Goal",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Goal[Checkboxes]",
+        "cf[10383]",
+        "Goal"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10383
+      }
+    },
+    {
+      "id": "customfield_10262",
+      "key": "customfield_10262",
+      "name": "Legacy-Key",
+      "untranslatedName": "Legacy-Key",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10262]",
+        "Legacy-Key",
+        "Legacy-Key[Short text]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10262
+      }
+    },
+    {
+      "id": "customfield_10384",
+      "key": "customfield_10384",
+      "name": "Roadmap",
+      "untranslatedName": "Roadmap",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Roadmap[Dropdown]",
+        "cf[10384]",
+        "Roadmap"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10384
+      }
+    },
+    {
+      "id": "customfield_10263",
+      "key": "customfield_10263",
+      "name": "Target Completion Date",
+      "untranslatedName": "Target Completion Date",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Target Completion Date",
+        "cf[10263]",
+        "Target Completion Date[Date]"
+      ],
+      "schema": {
+        "type": "date",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datepicker",
+        "customId": 10263
+      }
+    },
+    {
+      "id": "customfield_10265",
+      "key": "customfield_10265",
+      "name": "Summary Status",
+      "untranslatedName": "Summary Status",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10265]",
+        "Summary Status[Paragraph]",
+        "Summary Status"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10265
+      }
+    },
+    {
+      "id": "customfield_10388",
+      "key": "customfield_10388",
+      "name": "Teams",
+      "untranslatedName": "Teams",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Teams",
+        "cf[10388]",
+        "Teams[Checkboxes]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10388
+      }
+    },
+    {
+      "id": "customfield_10267",
+      "key": "customfield_10267",
+      "name": "Tour Setup Tasks",
+      "untranslatedName": "Tour Setup Tasks",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Tour Setup Tasks[Checkboxes]",
+        "cf[10267]",
+        "Tour Setup Tasks"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10267
+      }
+    },
+    {
+      "id": "customfield_10389",
+      "key": "customfield_10389",
+      "name": "Impact score",
+      "untranslatedName": "Impact score",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Impact score",
+        "Impact score[Custom formula]",
+        "cf[10389]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:formula",
+        "customId": 10389
+      }
+    },
+    {
+      "id": "customfield_10268",
+      "key": "customfield_10268",
+      "name": "QA Assignee ",
+      "untranslatedName": "QA Assignee ",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "QA Assignee [User Picker (single user)]",
+        "QA Assignee ",
+        "cf[10268]"
+      ],
+      "schema": {
+        "type": "user",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:userpicker",
+        "customId": 10268
+      }
+    },
+    {
+      "id": "customfield_10258",
+      "key": "customfield_10258",
+      "name": "Target end",
+      "untranslatedName": "Target end",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10258]",
+        "Target end"
+      ],
+      "schema": {
+        "type": "date",
+        "custom": "com.atlassian.jpo:jpo-custom-field-baseline-end",
+        "customId": 10258
+      }
+    },
+    {
+      "id": "customfield_10259",
+      "key": "customfield_10259",
+      "name": "Epic/Theme",
+      "untranslatedName": "Epic/Theme",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10259]",
+        "Epic/Theme[Labels]",
+        "Epic/Theme"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:labels",
+        "customId": 10259
+      }
+    },
+    {
+      "id": "customfield_10935",
+      "key": "customfield_10935",
+      "name": "Focus Areas",
+      "untranslatedName": "Focus Areas",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Focus Areas",
+        "Focus Areas[FocusAreas]",
+        "cf[10935]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "Focus Areas",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:focus-areas",
+        "customId": 10935
+      }
+    },
+    {
+      "id": "updated",
+      "key": "updated",
+      "name": "Updated",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "updated",
+        "updatedDate"
+      ],
+      "schema": {
+        "type": "datetime",
+        "system": "updated"
+      }
+    },
+    {
+      "id": "timeoriginalestimate",
+      "key": "timeoriginalestimate",
+      "name": "Original estimate",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [
+        "originalEstimate",
+        "timeoriginalestimate"
+      ],
+      "schema": {
+        "type": "number",
+        "system": "timeoriginalestimate"
+      }
+    },
+    {
+      "id": "customfield_10370",
+      "key": "customfield_10370",
+      "name": "Outage End",
+      "untranslatedName": "Outage End",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Outage End[Time stamp]",
+        "cf[10370]",
+        "Outage End"
+      ],
+      "schema": {
+        "type": "datetime",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datetime",
+        "customId": 10370
+      }
+    },
+    {
+      "id": "customfield_10371",
+      "key": "customfield_10371",
+      "name": "Time to done",
+      "untranslatedName": "Time to done",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10371]",
+        "Time to done"
+      ],
+      "schema": {
+        "type": "sd-servicelevelagreement",
+        "custom": "com.atlassian.servicedesk:sd-sla-field",
+        "customId": 10371
+      }
+    },
+    {
+      "id": "customfield_10250",
+      "key": "customfield_10250",
+      "name": "Issue color",
+      "untranslatedName": "Issue color",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10250]",
+        "Issue color"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.pyxis.greenhopper.jira:jsw-issue-color",
+        "customId": 10250
+      }
+    },
+    {
+      "id": "customfield_10372",
+      "key": "customfield_10372",
+      "name": "Sentiment",
+      "untranslatedName": "Sentiment",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10372]",
+        "Sentiment"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "sd-sentiment",
+        "custom": "com.atlassian.servicedesk.sentiment:sd-sentiment",
+        "customId": 10372
+      }
+    },
+    {
+      "id": "description",
+      "key": "description",
+      "name": "Description",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "description"
+      ],
+      "schema": {
+        "type": "string",
+        "system": "description"
+      }
+    },
+    {
+      "id": "customfield_10251",
+      "key": "customfield_10251",
+      "name": "Deployed To",
+      "untranslatedName": "Deployed To",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10251]",
+        "Deployed To[Short text]",
+        "Deployed To"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:readonlyfield",
+        "customId": 10251
+      }
+    },
+    {
+      "id": "customfield_10373",
+      "key": "customfield_10373",
+      "name": "Goals",
+      "untranslatedName": "Goals",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Goals",
+        "Goals[Goals]",
+        "cf[10373]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "Goals",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:goals",
+        "customId": 10373
+      }
+    },
+    {
+      "id": "customfield_10252",
+      "key": "customfield_10252",
+      "name": "Site",
+      "untranslatedName": "Site",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Site",
+        "Site[Dropdown]",
+        "cf[10252]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10252
+      }
+    },
+    {
+      "id": "customfield_10255",
+      "key": "customfield_10255",
+      "name": "QA Environment",
+      "untranslatedName": "QA Environment",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "QA Environment[Dropdown]",
+        "cf[10255]",
+        "QA Environment"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10255
+      }
+    },
+    {
+      "id": "customfield_10256",
+      "key": "customfield_10256",
+      "name": "Responsible Developer",
+      "untranslatedName": "Responsible Developer",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Responsible Developer",
+        "Responsible Developer[User Picker (single user)]",
+        "cf[10256]"
+      ],
+      "schema": {
+        "type": "user",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:userpicker",
+        "customId": 10256
+      }
+    },
+    {
+      "id": "customfield_10377",
+      "key": "customfield_10377",
+      "name": "Impact",
+      "untranslatedName": "Impact",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Impact",
+        "Impact[Rating]",
+        "cf[10377]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10377
+      }
+    },
+    {
+      "id": "timetracking",
+      "key": "timetracking",
+      "name": "Time tracking",
+      "custom": false,
+      "orderable": true,
+      "navigable": false,
+      "searchable": true,
+      "clauseNames": [],
+      "schema": {
+        "type": "timetracking",
+        "system": "timetracking"
+      }
+    },
+    {
+      "id": "customfield_10257",
+      "key": "customfield_10257",
+      "name": "Target start",
+      "untranslatedName": "Target start",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Target start",
+        "cf[10257]"
+      ],
+      "schema": {
+        "type": "date",
+        "custom": "com.atlassian.jpo:jpo-custom-field-baseline-start",
+        "customId": 10257
+      }
+    },
+    {
+      "id": "customfield_10368",
+      "key": "customfield_10368",
+      "name": "Kaptio Ticket Reference",
+      "untranslatedName": "Kaptio Ticket Reference",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10368]",
+        "Kaptio Ticket Reference[Short text]",
+        "Kaptio Ticket Reference"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10368
+      }
+    },
+    {
+      "id": "customfield_10247",
+      "key": "customfield_10247",
+      "name": "Story point estimate",
+      "untranslatedName": "Story point estimate",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10247]",
+        "Story point estimate"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "com.pyxis.greenhopper.jira:jsw-story-points",
+        "customId": 10247
+      }
+    },
+    {
+      "id": "customfield_10005",
+      "key": "customfield_10005",
+      "name": "Epic Color",
+      "untranslatedName": "Epic Color",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10005]",
+        "Epic Color"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.pyxis.greenhopper.jira:gh-epic-color",
+        "customId": 10005
+      }
+    },
+    {
+      "id": "customfield_10369",
+      "key": "customfield_10369",
+      "name": "Outage Start",
+      "untranslatedName": "Outage Start",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10369]",
+        "Outage Start",
+        "Outage Start[Time stamp]"
+      ],
+      "schema": {
+        "type": "datetime",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datetime",
+        "customId": 10369
+      }
+    },
+    {
+      "id": "customfield_10248",
+      "key": "customfield_10248",
+      "name": "QA Resource",
+      "untranslatedName": "QA Resource",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "QA Resource[User Picker (single user)]",
+        "QA Resource",
+        "cf[10248]"
+      ],
+      "schema": {
+        "type": "user",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:userpicker",
+        "customId": 10248
+      }
+    },
+    {
+      "id": "customfield_10006",
+      "key": "customfield_10006",
+      "name": "Epic Link",
+      "untranslatedName": "Epic Link",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10006]",
+        "Epic Link"
+      ],
+      "schema": {
+        "type": "any",
+        "custom": "com.pyxis.greenhopper.jira:gh-epic-link",
+        "customId": 10006
+      }
+    },
+    {
+      "id": "customfield_10007",
+      "key": "customfield_10007",
+      "name": "Parent Link",
+      "untranslatedName": "Parent Link",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Parent Link",
+        "cf[10007]"
+      ],
+      "schema": {
+        "type": "any",
+        "custom": "com.atlassian.jpo:jpo-custom-field-parent",
+        "customId": 10007
+      }
+    },
+    {
+      "id": "customfield_10803",
+      "key": "customfield_10803",
+      "name": "Copy Writing Complete",
+      "untranslatedName": "Copy Writing Complete",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Copy Writing Complete[Interval]",
+        "cf[10803]",
+        "Copy Writing Complete"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10803
+      }
+    },
+    {
+      "id": "summary",
+      "key": "summary",
+      "name": "Summary",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "summary"
+      ],
+      "schema": {
+        "type": "string",
+        "system": "summary"
+      }
+    },
+    {
+      "id": "customfield_10360",
+      "key": "customfield_10360",
+      "name": "Cycle",
+      "untranslatedName": "Cycle",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10360]",
+        "Cycle[Select List (multiple choices)]",
+        "Cycle"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect",
+        "customId": 10360
+      }
+    },
+    {
+      "id": "customfield_10361",
+      "key": "customfield_10361",
+      "name": "Phase",
+      "untranslatedName": "Phase",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10361]",
+        "Phase[Dropdown]",
+        "Phase"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10361
+      }
+    },
+    {
+      "id": "customfield_10362",
+      "key": "customfield_10362",
+      "name": "Program Tracking Labels",
+      "untranslatedName": "Program Tracking Labels",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Program Tracking Labels",
+        "Program Tracking Labels[Labels]",
+        "cf[10362]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:labels",
+        "customId": 10362
+      }
+    },
+    {
+      "id": "customfield_10363",
+      "key": "customfield_10363",
+      "name": "Design",
+      "untranslatedName": "Design",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Design",
+        "cf[10363]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "design.field.name",
+        "custom": "com.atlassian.jira.plugins.jira-development-integration-plugin:designcf",
+        "customId": 10363
+      }
+    },
+    {
+      "id": "customfield_10000",
+      "key": "customfield_10000",
+      "name": "Development",
+      "untranslatedName": "development",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10000]",
+        "development"
+      ],
+      "schema": {
+        "type": "any",
+        "custom": "com.atlassian.jira.plugins.jira-development-integration-plugin:devsummarycf",
+        "customId": 10000
+      }
+    },
+    {
+      "id": "customfield_10364",
+      "key": "customfield_10364",
+      "name": "Technical Design",
+      "untranslatedName": "Technical Design",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10364]",
+        "Technical Design",
+        "Technical Design[Paragraph]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10364
+      }
+    },
+    {
+      "id": "customfield_10001",
+      "key": "customfield_10001",
+      "name": "Team",
+      "untranslatedName": "Team",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Team[Team]",
+        "cf[10001]",
+        "Team"
+      ],
+      "schema": {
+        "type": "team",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:atlassian-team",
+        "customId": 10001,
+        "configuration": {
+          "com.atlassian.jira.plugin.system.customfieldtypes:atlassian-team": true
+        }
+      }
+    },
+    {
+      "id": "customfield_10365",
+      "key": "customfield_10365",
+      "name": "Vulnerability",
+      "untranslatedName": "Vulnerability",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10365]",
+        "Vulnerability"
+      ],
+      "schema": {
+        "type": "any",
+        "custom": "com.atlassian.jira.plugins.jira-development-integration-plugin:vulnerabilitycf",
+        "customId": 10365
+      }
+    },
+    {
+      "id": "customfield_10002",
+      "key": "customfield_10002",
+      "name": "Organizations",
+      "untranslatedName": "Organizations",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10002]",
+        "Organizations"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "sd-customerorganization",
+        "custom": "com.atlassian.servicedesk:sd-customer-organizations",
+        "customId": 10002
+      }
+    },
+    {
+      "id": "customfield_10366",
+      "key": "customfield_10366",
+      "name": "Department",
+      "untranslatedName": "Department",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Department[Short text]",
+        "cf[10366]",
+        "Department"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10176"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10366
+      }
+    },
+    {
+      "id": "customfield_10245",
+      "key": "customfield_10245",
+      "name": "Flagged",
+      "untranslatedName": "Flagged",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Flagged",
+        "Flagged[Checkboxes]",
+        "cf[10245]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10245
+      }
+    },
+    {
+      "id": "customfield_10003",
+      "key": "customfield_10003",
+      "name": "Epic Name",
+      "untranslatedName": "Epic Name",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Epic Name",
+        "cf[10003]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.pyxis.greenhopper.jira:gh-epic-label",
+        "customId": 10003
+      }
+    },
+    {
+      "id": "customfield_10367",
+      "key": "customfield_10367",
+      "name": "Department",
+      "untranslatedName": "Department",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Department[Short text]",
+        "Department",
+        "cf[10367]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10176"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10367
+      }
+    },
+    {
+      "id": "customfield_10246",
+      "key": "customfield_10246",
+      "name": "Start date",
+      "untranslatedName": "Start date",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Start date",
+        "Start date[Date]",
+        "cf[10246]"
+      ],
+      "schema": {
+        "type": "date",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datepicker",
+        "customId": 10246
+      }
+    },
+    {
+      "id": "customfield_10004",
+      "key": "customfield_10004",
+      "name": "Epic Status",
+      "untranslatedName": "Epic Status",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Epic Status",
+        "cf[10004]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.pyxis.greenhopper.jira:gh-epic-status",
+        "customId": 10004
+      }
+    },
+    {
+      "id": "customfield_10599",
+      "key": "customfield_10599",
+      "name": "Product Area",
+      "untranslatedName": "Product Area",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Product Area[Checkboxes]",
+        "cf[10599]",
+        "Product Area"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10599
+      }
+    },
+    {
+      "id": "customfield_10357",
+      "key": "customfield_10357",
+      "name": "CC",
+      "untranslatedName": "CC",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "CC[User Picker (multiple users)]",
+        "cf[10357]",
+        "CC"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "user",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiuserpicker",
+        "customId": 10357
+      }
+    },
+    {
+      "id": "customfield_10236",
+      "key": "customfield_10236",
+      "name": "Approvers",
+      "untranslatedName": "Approvers",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10236]",
+        "Approvers[User Picker (multiple users)]",
+        "Approvers"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "user",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiuserpicker",
+        "customId": 10236
+      }
+    },
+    {
+      "id": "customfield_10237",
+      "key": "customfield_10237",
+      "name": "Time to resolution",
+      "untranslatedName": "Time to resolution",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10237]",
+        "Time to resolution"
+      ],
+      "schema": {
+        "type": "sd-servicelevelagreement",
+        "custom": "com.atlassian.servicedesk:sd-sla-field",
+        "customId": 10237
+      }
+    },
+    {
+      "id": "customfield_10358",
+      "key": "com.atlassian.atlas.jira__project-key",
+      "name": "Project overview key",
+      "untranslatedName": "Project overview key",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Project overview key",
+        "cf[10358]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "read-only-string-issue-field",
+        "customId": 10358
+      }
+    },
+    {
+      "id": "customfield_10238",
+      "key": "customfield_10238",
+      "name": "Time to first response",
+      "untranslatedName": "Time to first response",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10238]",
+        "Time to first response"
+      ],
+      "schema": {
+        "type": "sd-servicelevelagreement",
+        "custom": "com.atlassian.servicedesk:sd-sla-field",
+        "customId": 10238
+      }
+    },
+    {
+      "id": "environment",
+      "key": "environment",
+      "name": "Environment",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "environment"
+      ],
+      "schema": {
+        "type": "string",
+        "system": "environment"
+      }
+    },
+    {
+      "id": "customfield_10359",
+      "key": "com.atlassian.atlas.jira__project-status",
+      "name": "Project overview status",
+      "untranslatedName": "Project overview status",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Project overview status",
+        "cf[10359]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "read-only-string-issue-field",
+        "customId": 10359
+      }
+    },
+    {
+      "id": "customfield_10239",
+      "key": "customfield_10239",
+      "name": "Request language",
+      "untranslatedName": "Request language",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Request language",
+        "cf[10239]"
+      ],
+      "schema": {
+        "type": "sd-request-lang",
+        "custom": "com.atlassian.servicedesk.servicedesk-lingo-integration-plugin:sd-request-language",
+        "customId": 10239
+      }
+    },
+    {
+      "id": "duedate",
+      "key": "duedate",
+      "name": "Due date",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "due",
+        "duedate"
+      ],
+      "schema": {
+        "type": "date",
+        "system": "duedate"
+      }
+    },
+    {
+      "id": "comment",
+      "key": "comment",
+      "name": "Comment",
+      "custom": false,
+      "orderable": true,
+      "navigable": false,
+      "searchable": true,
+      "clauseNames": [
+        "comment"
+      ],
+      "schema": {
+        "type": "comments-page",
+        "system": "comment"
+      }
+    },
+    {
+      "id": "statuscategorychangedate",
+      "key": "statuscategorychangedate",
+      "name": "Status Category Changed",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "statusCategoryChangedDate"
+      ],
+      "schema": {
+        "type": "datetime",
+        "system": "statuscategorychangedate"
+      }
+    },
+    {
+      "id": "customfield_10590",
+      "key": "customfield_10590",
+      "name": "Designs ready",
+      "untranslatedName": "Designs ready",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Designs ready[Checkbox]",
+        "cf[10590]",
+        "Designs ready"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10590
+      }
+    },
+    {
+      "id": "customfield_10591",
+      "key": "customfield_10591",
+      "name": "Project start",
+      "untranslatedName": "Project start",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Project start[Interval]",
+        "cf[10591]",
+        "Project start"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10591
+      }
+    },
+    {
+      "id": "customfield_10592",
+      "key": "customfield_10592",
+      "name": "Project target",
+      "untranslatedName": "Project target",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Project target[Interval]",
+        "cf[10592]",
+        "Project target"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10592
+      }
+    },
+    {
+      "id": "customfield_10350",
+      "key": "customfield_10350",
+      "name": "Deployment Checklist Updated",
+      "untranslatedName": "Deployment Checklist Updated",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10350]",
+        "Deployment Checklist Updated[Dropdown]",
+        "Deployment Checklist Updated"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10350
+      }
+    },
+    {
+      "id": "customfield_10593",
+      "key": "customfield_10593",
+      "name": "Theme",
+      "untranslatedName": "Theme",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Theme[Dropdown]",
+        "cf[10593]",
+        "Theme"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10593
+      }
+    },
+    {
+      "id": "customfield_10351",
+      "key": "customfield_10351",
+      "name": "Data Migration Checklist Updated",
+      "untranslatedName": "Data Migration Checklist Updated",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10351]",
+        "Data Migration Checklist Updated[Dropdown]",
+        "Data Migration Checklist Updated"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10351
+      }
+    },
+    {
+      "id": "fixVersions",
+      "key": "fixVersions",
+      "name": "Fix versions",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "fixVersion"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "version",
+        "system": "fixVersions"
+      }
+    },
+    {
+      "id": "customfield_10594",
+      "key": "customfield_10594",
+      "name": "Value",
+      "untranslatedName": "Value",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10594]",
+        "Value",
+        "Value[Rating]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10594
+      }
+    },
+    {
+      "id": "customfield_10473",
+      "key": "customfield_10473",
+      "name": "Needs Review",
+      "untranslatedName": "Needs Review",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10473]",
+        "Needs Review",
+        "Needs Review[Checkbox]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10473
+      }
+    },
+    {
+      "id": "customfield_10352",
+      "key": "customfield_10352",
+      "name": "Code Reviewed",
+      "untranslatedName": "Code Reviewed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Code Reviewed",
+        "Code Reviewed[Dropdown]",
+        "cf[10352]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10352
+      }
+    },
+    {
+      "id": "customfield_10595",
+      "key": "customfield_10595",
+      "name": "Effort",
+      "untranslatedName": "Effort",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Effort[Rating]",
+        "cf[10595]",
+        "Effort"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10595
+      }
+    },
+    {
+      "id": "customfield_10353",
+      "key": "customfield_10353",
+      "name": "Reviewed by the Business Analyst",
+      "untranslatedName": "Reviewed by the Business Analyst",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10353]",
+        "Reviewed by the Business Analyst",
+        "Reviewed by the Business Analyst[Dropdown]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10353
+      }
+    },
+    {
+      "id": "customfield_10232",
+      "key": "customfield_10232",
+      "name": "Request Type",
+      "untranslatedName": "Request Type",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10232]",
+        "Request Type"
+      ],
+      "schema": {
+        "type": "sd-customerrequesttype",
+        "custom": "com.atlassian.servicedesk:vp-origin",
+        "customId": 10232
+      }
+    },
+    {
+      "id": "customfield_10596",
+      "key": "customfield_10596",
+      "name": "Idea short description",
+      "untranslatedName": "Idea short description",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Idea short description",
+        "cf[10596]",
+        "Idea short description[Short text]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10596
+      }
+    },
+    {
+      "id": "customfield_10354",
+      "key": "customfield_10354",
+      "name": "Reviewed by Solution Architect",
+      "untranslatedName": "Reviewed by Solution Architect",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Reviewed by Solution Architect[Dropdown]",
+        "cf[10354]",
+        "Reviewed by Solution Architect"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10354
+      }
+    },
+    {
+      "id": "customfield_10233",
+      "key": "customfield_10233",
+      "name": "Request participants",
+      "untranslatedName": "Request participants",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10233]",
+        "Request participants"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "user",
+        "custom": "com.atlassian.servicedesk:sd-request-participants",
+        "customId": 10233
+      }
+    },
+    {
+      "id": "customfield_10597",
+      "key": "customfield_10597",
+      "name": "Confidence",
+      "untranslatedName": "Confidence",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10597]",
+        "Confidence",
+        "Confidence[Slider]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:slider",
+        "customId": 10597
+      }
+    },
+    {
+      "id": "customfield_10234",
+      "key": "customfield_10234",
+      "name": "Satisfaction",
+      "untranslatedName": "Satisfaction",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10234]",
+        "Satisfaction"
+      ],
+      "schema": {
+        "type": "sd-feedback",
+        "custom": "com.atlassian.servicedesk:sd-request-feedback",
+        "customId": 10234
+      }
+    },
+    {
+      "id": "customfield_10598",
+      "key": "customfield_10598",
+      "name": "Documents",
+      "untranslatedName": "Documents",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10598]",
+        "Documents[URL Field]",
+        "Documents"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:url",
+        "customId": 10598
+      }
+    },
+    {
+      "id": "customfield_10356",
+      "key": "customfield_10356",
+      "name": "Select Systems Required",
+      "untranslatedName": "Select Systems Required",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Select Systems Required[Select List (multiple choices)]",
+        "cf[10356]",
+        "Select Systems Required"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiselect",
+        "customId": 10356
+      }
+    },
+    {
+      "id": "customfield_10235",
+      "key": "customfield_10235",
+      "name": "Satisfaction date",
+      "untranslatedName": "Satisfaction date",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Satisfaction date",
+        "cf[10235]"
+      ],
+      "schema": {
+        "type": "datetime",
+        "custom": "com.atlassian.servicedesk:sd-request-feedback-date",
+        "customId": 10235
+      }
+    },
+    {
+      "id": "customfield_10346",
+      "key": "customfield_10346",
+      "name": "Acceptance Criteria",
+      "untranslatedName": "Acceptance Criteria",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10346]",
+        "Acceptance Criteria[Paragraph]",
+        "Acceptance Criteria"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10346
+      }
+    },
+    {
+      "id": "customfield_10104",
+      "key": "customfield_10104",
+      "name": "Rank",
+      "untranslatedName": "Rank",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10104]",
+        "Rank"
+      ],
+      "schema": {
+        "type": "any",
+        "custom": "com.pyxis.greenhopper.jira:gh-lexo-rank",
+        "customId": 10104
+      }
+    },
+    {
+      "id": "customfield_10588",
+      "key": "customfield_10588",
+      "name": "Customer segments",
+      "untranslatedName": "Customer segments",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Customer segments[Checkboxes]",
+        "Customer segments",
+        "cf[10588]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10588
+      }
+    },
+    {
+      "id": "customfield_10347",
+      "key": "customfield_10347",
+      "name": "Test Cases Compiled",
+      "untranslatedName": "Test Cases Compiled",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10347]",
+        "Test Cases Compiled",
+        "Test Cases Compiled[Dropdown]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10347
+      }
+    },
+    {
+      "id": "customfield_10105",
+      "key": "customfield_10105",
+      "name": "Story Points",
+      "untranslatedName": "Story Points",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10105]",
+        "Story Points[Number]",
+        "Story Points"
+      ],
+      "schema": {
+        "type": "number",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+        "customId": 10105
+      }
+    },
+    {
+      "id": "customfield_10589",
+      "key": "customfield_10589",
+      "name": "Spec ready",
+      "untranslatedName": "Spec ready",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Spec ready[Checkbox]",
+        "cf[10589]",
+        "Spec ready"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10589
+      }
+    },
+    {
+      "id": "customfield_10348",
+      "key": "customfield_10348",
+      "name": "Story Groomed",
+      "untranslatedName": "Story Groomed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10348]",
+        "Story Groomed[Dropdown]",
+        "Story Groomed"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10348
+      }
+    },
+    {
+      "id": "customfield_10349",
+      "key": "customfield_10349",
+      "name": "Design Document Updates Completed",
+      "untranslatedName": "Design Document Updates Completed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Design Document Updates Completed[Dropdown]",
+        "cf[10349]",
+        "Design Document Updates Completed"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10349
+      }
+    },
+    {
+      "id": "customfield_10902",
+      "key": "customfield_10902",
+      "name": "Acceptance Criteria",
+      "untranslatedName": "Acceptance Criteria",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Acceptance Criteria[Paragraph]",
+        "cf[10902]",
+        "Acceptance Criteria"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10446"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10902
+      }
+    },
+    {
+      "id": "customfield_10903",
+      "key": "customfield_10903",
+      "name": "Cluster",
+      "untranslatedName": "Cluster",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Cluster[Labels]",
+        "Cluster",
+        "cf[10903]"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:labels",
+        "customId": 10903
+      }
+    },
+    {
+      "id": "customfield_10581",
+      "key": "customfield_10581",
+      "name": "Goal",
+      "untranslatedName": "Goal",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Goal[Checkboxes]",
+        "cf[10581]",
+        "Goal"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10581
+      }
+    },
+    {
+      "id": "customfield_10582",
+      "key": "customfield_10582",
+      "name": "Roadmap",
+      "untranslatedName": "Roadmap",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Roadmap[Dropdown]",
+        "cf[10582]",
+        "Roadmap"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10582
+      }
+    },
+    {
+      "id": "customfield_10340",
+      "key": "customfield_10340",
+      "name": "Test Cases Compiled",
+      "untranslatedName": "Test Cases Compiled",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Test Cases Compiled",
+        "Test Cases Compiled[Dropdown]",
+        "cf[10340]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10340
+      }
+    },
+    {
+      "id": "customfield_10341",
+      "key": "customfield_10341",
+      "name": "Deployment Checklist Updated",
+      "untranslatedName": "Deployment Checklist Updated",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Deployment Checklist Updated[Dropdown]",
+        "cf[10341]",
+        "Deployment Checklist Updated"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10341
+      }
+    },
+    {
+      "id": "customfield_10342",
+      "key": "customfield_10342",
+      "name": "Data Migration Checklist Updated",
+      "untranslatedName": "Data Migration Checklist Updated",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10342]",
+        "Data Migration Checklist Updated[Dropdown]",
+        "Data Migration Checklist Updated"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10342
+      }
+    },
+    {
+      "id": "customfield_10100",
+      "key": "customfield_10100",
+      "name": "[CHART] Date of First Response",
+      "untranslatedName": "[CHART] Date of First Response",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "[CHART] Date of First Response[Date of first response]",
+        "cf[10100]",
+        "[CHART] Date of First Response"
+      ],
+      "schema": {
+        "type": "datetime",
+        "custom": "com.atlassian.jira.ext.charting:firstresponsedate",
+        "customId": 10100
+      }
+    },
+    {
+      "id": "priority",
+      "key": "priority",
+      "name": "Priority",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "priority"
+      ],
+      "schema": {
+        "type": "priority",
+        "system": "priority"
+      }
+    },
+    {
+      "id": "customfield_10343",
+      "key": "customfield_10343",
+      "name": "Code Reviewed",
+      "untranslatedName": "Code Reviewed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10343]",
+        "Code Reviewed",
+        "Code Reviewed[Dropdown]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10343
+      }
+    },
+    {
+      "id": "customfield_10101",
+      "key": "customfield_10101",
+      "name": "[CHART] Time in Status",
+      "untranslatedName": "[CHART] Time in Status",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10101]",
+        "[CHART] Time in Status[Time in Status]",
+        "[CHART] Time in Status"
+      ],
+      "schema": {
+        "type": "any",
+        "custom": "com.atlassian.jira.ext.charting:timeinstatus",
+        "customId": 10101
+      }
+    },
+    {
+      "id": "customfield_10344",
+      "key": "customfield_10344",
+      "name": "Reviewed by the Business Analyst",
+      "untranslatedName": "Reviewed by the Business Analyst",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Reviewed by the Business Analyst",
+        "Reviewed by the Business Analyst[Dropdown]",
+        "cf[10344]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10344
+      }
+    },
+    {
+      "id": "customfield_10102",
+      "key": "customfield_10102",
+      "name": "Approvals",
+      "untranslatedName": "Approvals",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Approvals",
+        "Approvals[Approvals]",
+        "cf[10102]"
+      ],
+      "schema": {
+        "type": "sd-approvals",
+        "custom": "com.atlassian.servicedesk.approvals-plugin:sd-approvals",
+        "customId": 10102
+      }
+    },
+    {
+      "id": "customfield_10586",
+      "key": "customfield_10586",
+      "name": "Teams",
+      "untranslatedName": "Teams",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10586]",
+        "Teams",
+        "Teams[Checkboxes]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10586
+      }
+    },
+    {
+      "id": "customfield_10345",
+      "key": "customfield_10345",
+      "name": "Reviewed by Solution Architect",
+      "untranslatedName": "Reviewed by Solution Architect",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Reviewed by Solution Architect[Dropdown]",
+        "Reviewed by Solution Architect",
+        "cf[10345]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10345
+      }
+    },
+    {
+      "id": "customfield_10103",
+      "key": "customfield_10103",
+      "name": "Sprint",
+      "untranslatedName": "Sprint",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10103]",
+        "Sprint"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "json",
+        "custom": "com.pyxis.greenhopper.jira:gh-sprint",
+        "customId": 10103
+      }
+    },
+    {
+      "id": "customfield_10587",
+      "key": "customfield_10587",
+      "name": "Impact score",
+      "untranslatedName": "Impact score",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10587]",
+        "Impact score",
+        "Impact score[Custom formula]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:formula",
+        "customId": 10587
+      }
+    },
+    {
+      "id": "customfield_10335",
+      "key": "customfield_10335",
+      "name": "Reviewed by the Business Analyst",
+      "untranslatedName": "Reviewed by the Business Analyst",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10335]",
+        "Reviewed by the Business Analyst",
+        "Reviewed by the Business Analyst[Dropdown]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10163"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10335
+      }
+    },
+    {
+      "id": "customfield_10336",
+      "key": "customfield_10336",
+      "name": "Reviewed by Solution Architect",
+      "untranslatedName": "Reviewed by Solution Architect",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Reviewed by Solution Architect[Dropdown]",
+        "cf[10336]",
+        "Reviewed by Solution Architect"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10163"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10336
+      }
+    },
+    {
+      "id": "customfield_10337",
+      "key": "customfield_10337",
+      "name": "Acceptance Criteria",
+      "untranslatedName": "Acceptance Criteria",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Acceptance Criteria[Paragraph]",
+        "cf[10337]",
+        "Acceptance Criteria"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10337
+      }
+    },
+    {
+      "id": "customfield_10338",
+      "key": "customfield_10338",
+      "name": "Story Groomed",
+      "untranslatedName": "Story Groomed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Story Groomed[Dropdown]",
+        "cf[10338]",
+        "Story Groomed"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10338
+      }
+    },
+    {
+      "id": "timeestimate",
+      "key": "timeestimate",
+      "name": "Remaining Estimate",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [
+        "remainingEstimate",
+        "timeestimate"
+      ],
+      "schema": {
+        "type": "number",
+        "system": "timeestimate"
+      }
+    },
+    {
+      "id": "customfield_10339",
+      "key": "customfield_10339",
+      "name": "Design Document Updates Completed",
+      "untranslatedName": "Design Document Updates Completed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10339]",
+        "Design Document Updates Completed[Dropdown]",
+        "Design Document Updates Completed"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10339
+      }
+    },
+    {
+      "id": "versions",
+      "key": "versions",
+      "name": "Affects versions",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "affectedVersion"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "version",
+        "system": "versions"
+      }
+    },
+    {
+      "id": "status",
+      "key": "status",
+      "name": "Status",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "status"
+      ],
+      "schema": {
+        "type": "status",
+        "system": "status"
+      }
+    },
+    {
+      "id": "issuekey",
+      "key": "issuekey",
+      "name": "Key",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [
+        "id",
+        "issue",
+        "issuekey",
+        "key",
+        "workItem",
+        "workItemKey"
+      ]
+    },
+    {
+      "id": "customfield_10330",
+      "key": "customfield_10330",
+      "name": "Design Document Updates Completed",
+      "untranslatedName": "Design Document Updates Completed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Design Document Updates Completed[Dropdown]",
+        "cf[10330]",
+        "Design Document Updates Completed"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10163"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10330
+      }
+    },
+    {
+      "id": "customfield_10331",
+      "key": "customfield_10331",
+      "name": "Test Cases Compiled",
+      "untranslatedName": "Test Cases Compiled",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10331]",
+        "Test Cases Compiled",
+        "Test Cases Compiled[Dropdown]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10163"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10331
+      }
+    },
+    {
+      "id": "customfield_10332",
+      "key": "customfield_10332",
+      "name": "Deployment Checklist Updated",
+      "untranslatedName": "Deployment Checklist Updated",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10332]",
+        "Deployment Checklist Updated[Dropdown]",
+        "Deployment Checklist Updated"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10163"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10332
+      }
+    },
+    {
+      "id": "customfield_10575",
+      "key": "customfield_10575",
+      "name": "Impact",
+      "untranslatedName": "Impact",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Impact",
+        "cf[10575]",
+        "Impact[Rating]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10575
+      }
+    },
+    {
+      "id": "customfield_10333",
+      "key": "customfield_10333",
+      "name": "Data Migration Checklist Updated",
+      "untranslatedName": "Data Migration Checklist Updated",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10333]",
+        "Data Migration Checklist Updated[Dropdown]",
+        "Data Migration Checklist Updated"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10163"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10333
+      }
+    },
+    {
+      "id": "customfield_10334",
+      "key": "customfield_10334",
+      "name": "Code Reviewed",
+      "untranslatedName": "Code Reviewed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Code Reviewed",
+        "Code Reviewed[Dropdown]",
+        "cf[10334]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10163"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10334
+      }
+    },
+    {
+      "id": "customfield_10324",
+      "key": "customfield_10324",
+      "name": "Workaround",
+      "untranslatedName": "Workaround",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10324]",
+        "Workaround",
+        "Workaround[Paragraph]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10324
+      }
+    },
+    {
+      "id": "customfield_10325",
+      "key": "customfield_10325",
+      "name": "Category",
+      "untranslatedName": "Category",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Category[Category]",
+        "cf[10325]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:jwm-category",
+        "customId": 10325
+      }
+    },
+    {
+      "id": "customfield_10326",
+      "key": "customfield_10326",
+      "name": "Date Done",
+      "untranslatedName": "Date Done",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10326]",
+        "Date Done[Date]",
+        "Date Done"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10161"
+        }
+      },
+      "schema": {
+        "type": "date",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datepicker",
+        "customId": 10326
+      }
+    },
+    {
+      "id": "customfield_10327",
+      "key": "customfield_10327",
+      "name": "Due Date",
+      "untranslatedName": "Due Date",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Due Date[Date]",
+        "cf[10327]",
+        "Due Date"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10158"
+        }
+      },
+      "schema": {
+        "type": "date",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datepicker",
+        "customId": 10327
+      }
+    },
+    {
+      "id": "aggregatetimeestimate",
+      "key": "aggregatetimeestimate",
+      "name": "\u03a3 Remaining Estimate",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [],
+      "schema": {
+        "type": "number",
+        "system": "aggregatetimeestimate"
+      }
+    },
+    {
+      "id": "customfield_10328",
+      "key": "customfield_10328",
+      "name": "Acceptance Criteria",
+      "untranslatedName": "Acceptance Criteria",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10328]",
+        "Acceptance Criteria[Paragraph]",
+        "Acceptance Criteria"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10163"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10328
+      }
+    },
+    {
+      "id": "customfield_10329",
+      "key": "customfield_10329",
+      "name": "Story Groomed",
+      "untranslatedName": "Story Groomed",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10329]",
+        "Story Groomed[Dropdown]",
+        "Story Groomed"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10163"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10329
+      }
+    },
+    {
+      "id": "creator",
+      "key": "creator",
+      "name": "Creator",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "creator"
+      ],
+      "schema": {
+        "type": "user",
+        "system": "creator"
+      }
+    },
+    {
+      "id": "aggregateprogress",
+      "key": "aggregateprogress",
+      "name": "\u03a3 Progress",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [],
+      "schema": {
+        "type": "progress",
+        "system": "aggregateprogress"
+      }
+    },
+    {
+      "id": "customfield_10440",
+      "key": "customfield_10440",
+      "name": "Start Date",
+      "untranslatedName": "Start Date",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10440]",
+        "Start Date[Interval]",
+        "Start Date"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10440
+      }
+    },
+    {
+      "id": "customfield_10441",
+      "key": "customfield_10441",
+      "name": "End Date",
+      "untranslatedName": "End Date",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "End Date[Interval]",
+        "End Date",
+        "cf[10441]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10441
+      }
+    },
+    {
+      "id": "customfield_10320",
+      "key": "customfield_10320",
+      "name": "Actual start",
+      "untranslatedName": "Actual start",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10320]",
+        "Actual start[Time stamp]",
+        "Actual start"
+      ],
+      "schema": {
+        "type": "datetime",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datetime",
+        "customId": 10320
+      }
+    },
+    {
+      "id": "customfield_10321",
+      "key": "customfield_10321",
+      "name": "Actual end",
+      "untranslatedName": "Actual end",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Actual end[Time stamp]",
+        "cf[10321]",
+        "Actual end"
+      ],
+      "schema": {
+        "type": "datetime",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datetime",
+        "customId": 10321
+      }
+    },
+    {
+      "id": "customfield_10322",
+      "key": "customfield_10322",
+      "name": "Investigation reason",
+      "untranslatedName": "Investigation reason",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Investigation reason",
+        "Investigation reason[Dropdown]",
+        "cf[10322]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10322
+      }
+    },
+    {
+      "id": "customfield_10323",
+      "key": "customfield_10323",
+      "name": "Root cause",
+      "untranslatedName": "Root cause",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Root cause[Paragraph]",
+        "Root cause",
+        "cf[10323]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10323
+      }
+    },
+    {
+      "id": "customfield_10434",
+      "key": "customfield_10434",
+      "name": "Product Area",
+      "untranslatedName": "Product Area",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Product Area[Checkboxes]",
+        "cf[10434]",
+        "Product Area"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10434
+      }
+    },
+    {
+      "id": "customfield_10313",
+      "key": "customfield_10313",
+      "name": "Major incident",
+      "untranslatedName": "Major incident",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10313]",
+        "Major incident"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.modules.servicemanagement.major-incident-entity:major-incident-entity-field-cftype",
+        "customId": 10313
+      }
+    },
+    {
+      "id": "customfield_10435",
+      "key": "customfield_10435",
+      "name": "Design target",
+      "untranslatedName": "Design target",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Design target",
+        "cf[10435]",
+        "Design target[Interval]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10435
+      }
+    },
+    {
+      "id": "customfield_10314",
+      "key": "customfield_10314",
+      "name": "Change reason",
+      "untranslatedName": "Change reason",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Change reason",
+        "cf[10314]",
+        "Change reason[Dropdown]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10314
+      }
+    },
+    {
+      "id": "customfield_10436",
+      "key": "customfield_10436",
+      "name": "Summary Status",
+      "untranslatedName": "Summary Status",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Summary Status[Dropdown]",
+        "cf[10436]",
+        "Summary Status"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10436
+      }
+    },
+    {
+      "id": "customfield_10315",
+      "key": "customfield_10315",
+      "name": "Implementation plan",
+      "untranslatedName": "Implementation plan",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Implementation plan[Paragraph]",
+        "Implementation plan",
+        "cf[10315]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10315
+      }
+    },
+    {
+      "id": "customfield_10437",
+      "key": "customfield_10437",
+      "name": "Cycle",
+      "untranslatedName": "Cycle",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10437]",
+        "Cycle",
+        "Cycle[Number]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+        "customId": 10437
+      }
+    },
+    {
+      "id": "customfield_10316",
+      "key": "customfield_10316",
+      "name": "Backout plan",
+      "untranslatedName": "Backout plan",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Backout plan",
+        "Backout plan[Paragraph]",
+        "cf[10316]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10316
+      }
+    },
+    {
+      "id": "customfield_10317",
+      "key": "customfield_10317",
+      "name": "Test plan",
+      "untranslatedName": "Test plan",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10317]",
+        "Test plan",
+        "Test plan[Paragraph]"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textarea",
+        "customId": 10317
+      }
+    },
+    {
+      "id": "customfield_10318",
+      "key": "customfield_10318",
+      "name": "Planned start",
+      "untranslatedName": "Planned start",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10318]",
+        "Planned start[Time stamp]",
+        "Planned start"
+      ],
+      "schema": {
+        "type": "datetime",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datetime",
+        "customId": 10318
+      }
+    },
+    {
+      "id": "customfield_10319",
+      "key": "customfield_10319",
+      "name": "Planned end",
+      "untranslatedName": "Planned end",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Planned end",
+        "Planned end[Time stamp]",
+        "cf[10319]"
+      ],
+      "schema": {
+        "type": "datetime",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:datetime",
+        "customId": 10319
+      }
+    },
+    {
+      "id": "timespent",
+      "key": "timespent",
+      "name": "Time Spent",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [
+        "timespent"
+      ],
+      "schema": {
+        "type": "number",
+        "system": "timespent"
+      }
+    },
+    {
+      "id": "customfield_10671",
+      "key": "customfield_10671",
+      "name": "Design Notes",
+      "untranslatedName": "Design Notes",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Design Notes[Short text]",
+        "cf[10671]",
+        "Design Notes"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10671
+      }
+    },
+    {
+      "id": "aggregatetimespent",
+      "key": "aggregatetimespent",
+      "name": "\u03a3 Time Spent",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": [],
+      "schema": {
+        "type": "number",
+        "system": "aggregatetimespent"
+      }
+    },
+    {
+      "id": "customfield_10672",
+      "key": "customfield_10672",
+      "name": "First Review with Business",
+      "untranslatedName": "First Review with Business",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "First Review with Business",
+        "First Review with Business[Interval]",
+        "cf[10672]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10672
+      }
+    },
+    {
+      "id": "customfield_10430",
+      "key": "customfield_10430",
+      "name": "Effort",
+      "untranslatedName": "Effort",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Effort[Rating]",
+        "cf[10430]",
+        "Effort"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10430
+      }
+    },
+    {
+      "id": "customfield_10431",
+      "key": "customfield_10431",
+      "name": "Idea short description",
+      "untranslatedName": "Idea short description",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Idea short description",
+        "cf[10431]",
+        "Idea short description[Short text]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10431
+      }
+    },
+    {
+      "id": "customfield_10310",
+      "key": "customfield_10310",
+      "name": "Time to review normal change",
+      "untranslatedName": "Time to review normal change",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Time to review normal change",
+        "cf[10310]"
+      ],
+      "schema": {
+        "type": "sd-servicelevelagreement",
+        "custom": "com.atlassian.servicedesk:sd-sla-field",
+        "customId": 10310
+      }
+    },
+    {
+      "id": "customfield_10673",
+      "key": "customfield_10673",
+      "name": "Reqs & Design Complete",
+      "untranslatedName": "Reqs & Design Complete",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Reqs & Design Complete",
+        "Reqs & Design Complete[Interval]",
+        "cf[10673]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10673
+      }
+    },
+    {
+      "id": "customfield_10432",
+      "key": "customfield_10432",
+      "name": "Confidence",
+      "untranslatedName": "Confidence",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10432]",
+        "Confidence",
+        "Confidence[Slider]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:slider",
+        "customId": 10432
+      }
+    },
+    {
+      "id": "customfield_10311",
+      "key": "customfield_10311",
+      "name": "Source",
+      "untranslatedName": "Source",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Source[Dropdown]",
+        "cf[10311]",
+        "Source"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10311
+      }
+    },
+    {
+      "id": "customfield_10674",
+      "key": "customfield_10674",
+      "name": "Dev Feasibility Review",
+      "untranslatedName": "Dev Feasibility Review",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10674]",
+        "Dev Feasibility Review[Interval]",
+        "Dev Feasibility Review"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10281"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10674
+      }
+    },
+    {
+      "id": "customfield_10433",
+      "key": "customfield_10433",
+      "name": "Documents",
+      "untranslatedName": "Documents",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10433]",
+        "Documents[URL Field]",
+        "Documents"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:url",
+        "customId": 10433
+      }
+    },
+    {
+      "id": "customfield_10312",
+      "key": "customfield_10312",
+      "name": "Change risk",
+      "untranslatedName": "Change risk",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Change risk",
+        "Change risk[Dropdown]",
+        "cf[10312]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10312
+      }
+    },
+    {
+      "id": "customfield_10423",
+      "key": "customfield_10423",
+      "name": "Customer segments",
+      "untranslatedName": "Customer segments",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Customer segments[Checkboxes]",
+        "Customer segments",
+        "cf[10423]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10423
+      }
+    },
+    {
+      "id": "customfield_10302",
+      "key": "customfield_10302",
+      "name": "Pending reason",
+      "untranslatedName": "Pending reason",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10302]",
+        "Pending reason",
+        "Pending reason[Dropdown]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10302
+      }
+    },
+    {
+      "id": "customfield_10424",
+      "key": "customfield_10424",
+      "name": "Spec ready",
+      "untranslatedName": "Spec ready",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Spec ready[Checkbox]",
+        "cf[10424]",
+        "Spec ready"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10424
+      }
+    },
+    {
+      "id": "customfield_10303",
+      "key": "customfield_10303",
+      "name": "Impact",
+      "untranslatedName": "Impact",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Impact",
+        "cf[10303]",
+        "Impact[Dropdown]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10303
+      }
+    },
+    {
+      "id": "customfield_10425",
+      "key": "customfield_10425",
+      "name": "Designs ready",
+      "untranslatedName": "Designs ready",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Designs ready[Checkbox]",
+        "cf[10425]",
+        "Designs ready"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10425
+      }
+    },
+    {
+      "id": "customfield_10304",
+      "key": "customfield_10304",
+      "name": "Product categorization",
+      "untranslatedName": "Product categorization",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Product categorization[Select List (cascading)]",
+        "Product categorization",
+        "cf[10304]"
+      ],
+      "schema": {
+        "type": "option-with-child",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:cascadingselect",
+        "customId": 10304
+      }
+    },
+    {
+      "id": "customfield_10426",
+      "key": "customfield_10426",
+      "name": "Project start",
+      "untranslatedName": "Project start",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10426]",
+        "Project start[Interval]",
+        "Project start"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10426
+      }
+    },
+    {
+      "id": "customfield_10305",
+      "key": "customfield_10305",
+      "name": "Operational categorization",
+      "untranslatedName": "Operational categorization",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Operational categorization[Select List (cascading)]",
+        "Operational categorization",
+        "cf[10305]"
+      ],
+      "schema": {
+        "type": "option-with-child",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:cascadingselect",
+        "customId": 10305
+      }
+    },
+    {
+      "id": "customfield_10427",
+      "key": "customfield_10427",
+      "name": "Project target",
+      "untranslatedName": "Project target",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Project target[Interval]",
+        "cf[10427]",
+        "Project target"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10427
+      }
+    },
+    {
+      "id": "customfield_10306",
+      "key": "customfield_10306",
+      "name": "Change type",
+      "untranslatedName": "Change type",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10306]",
+        "Change type[Dropdown]",
+        "Change type"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10306
+      }
+    },
+    {
+      "id": "customfield_10307",
+      "key": "customfield_10307",
+      "name": "Affected hardware",
+      "untranslatedName": "Affected hardware",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10307]",
+        "Affected hardware[Short text]",
+        "Affected hardware"
+      ],
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10307
+      }
+    },
+    {
+      "id": "customfield_10428",
+      "key": "customfield_10428",
+      "name": "Category",
+      "untranslatedName": "Category",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Category[Dropdown]",
+        "cf[10428]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10428
+      }
+    },
+    {
+      "id": "customfield_10308",
+      "key": "customfield_10308",
+      "name": "Severity",
+      "untranslatedName": "Severity",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10308]",
+        "Severity",
+        "Severity[Dropdown]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10308
+      }
+    },
+    {
+      "id": "customfield_10429",
+      "key": "customfield_10429",
+      "name": "Value",
+      "untranslatedName": "Value",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Value",
+        "Value[Rating]",
+        "cf[10429]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10429
+      }
+    },
+    {
+      "id": "customfield_10309",
+      "key": "customfield_10309",
+      "name": "Time to close after resolution",
+      "untranslatedName": "Time to close after resolution",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Time to close after resolution",
+        "cf[10309]"
+      ],
+      "schema": {
+        "type": "sd-servicelevelagreement",
+        "custom": "com.atlassian.servicedesk:sd-sla-field",
+        "customId": 10309
+      }
+    },
+    {
+      "id": "workratio",
+      "key": "workratio",
+      "name": "Work Ratio",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "workratio"
+      ],
+      "schema": {
+        "type": "number",
+        "system": "workratio"
+      }
+    },
+    {
+      "id": "issuerestriction",
+      "key": "issuerestriction",
+      "name": "Restrict to",
+      "custom": false,
+      "orderable": true,
+      "navigable": false,
+      "searchable": true,
+      "clauseNames": [],
+      "schema": {
+        "type": "issuerestriction",
+        "system": "issuerestriction"
+      }
+    },
+    {
+      "id": "thumbnail",
+      "key": "thumbnail",
+      "name": "Images",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": false,
+      "clauseNames": []
+    },
+    {
+      "id": "created",
+      "key": "created",
+      "name": "Created",
+      "custom": false,
+      "orderable": false,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "created",
+        "createdDate"
+      ],
+      "schema": {
+        "type": "datetime",
+        "system": "created"
+      }
+    },
+    {
+      "id": "customfield_10540",
+      "key": "customfield_10540",
+      "name": "Department",
+      "untranslatedName": "Department",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Department[Short text]",
+        "Department",
+        "cf[10540]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10248"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10540
+      }
+    },
+    {
+      "id": "customfield_10541",
+      "key": "customfield_10541",
+      "name": "Discovery Cycle",
+      "untranslatedName": "Discovery Cycle",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10541]",
+        "Discovery Cycle[Checkboxes]",
+        "Discovery Cycle"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10541
+      }
+    },
+    {
+      "id": "customfield_10542",
+      "key": "customfield_10542",
+      "name": "Delivery Cycle",
+      "untranslatedName": "Delivery Cycle",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Delivery Cycle[Checkboxes]",
+        "cf[10542]",
+        "Delivery Cycle"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10542
+      }
+    },
+    {
+      "id": "customfield_10421",
+      "key": "customfield_10421",
+      "name": "Teams",
+      "untranslatedName": "Teams",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10421]",
+        "Teams",
+        "Teams[Checkboxes]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10421
+      }
+    },
+    {
+      "id": "customfield_10422",
+      "key": "customfield_10422",
+      "name": "Impact score",
+      "untranslatedName": "Impact score",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10422]",
+        "Impact score",
+        "Impact score[Custom formula]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:formula",
+        "customId": 10422
+      }
+    },
+    {
+      "id": "customfield_10301",
+      "key": "customfield_10301",
+      "name": "Urgency",
+      "untranslatedName": "Urgency",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Urgency[Dropdown]",
+        "Urgency",
+        "cf[10301]"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10301
+      }
+    },
+    {
+      "id": "customfield_10416",
+      "key": "customfield_10416",
+      "name": "Goal",
+      "untranslatedName": "Goal",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Goal[Checkboxes]",
+        "Goal",
+        "cf[10416]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10416
+      }
+    },
+    {
+      "id": "customfield_10539",
+      "key": "customfield_10539",
+      "name": "Department",
+      "untranslatedName": "Department",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Department[Short text]",
+        "cf[10539]",
+        "Department"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10248"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10539
+      }
+    },
+    {
+      "id": "customfield_10410",
+      "key": "customfield_10410",
+      "name": "Impact",
+      "untranslatedName": "Impact",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Impact",
+        "cf[10410]",
+        "Impact[Rating]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10215"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10410
+      }
+    },
+    {
+      "id": "customfield_10401",
+      "key": "customfield_10401",
+      "name": "Product Area",
+      "untranslatedName": "Product Area",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Product Area[Checkboxes]",
+        "cf[10401]",
+        "Product Area"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10401
+      }
+    },
+    {
+      "id": "customfield_10764",
+      "key": "customfield_10764",
+      "name": "Product Area",
+      "untranslatedName": "Product Area",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10764]",
+        "Product Area[Checkboxes]",
+        "Product Area"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10764
+      }
+    },
+    {
+      "id": "customfield_10402",
+      "key": "customfield_10402",
+      "name": "Business Approved",
+      "untranslatedName": "Business Approved",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Business Approved[Checkbox]",
+        "cf[10402]",
+        "Business Approved"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10402
+      }
+    },
+    {
+      "id": "customfield_10765",
+      "key": "customfield_10765",
+      "name": "Summary Status",
+      "untranslatedName": "Summary Status",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Summary Status[Dropdown]",
+        "cf[10765]",
+        "Summary Status"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10765
+      }
+    },
+    {
+      "id": "security",
+      "key": "security",
+      "name": "Security Level",
+      "custom": false,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "level"
+      ],
+      "schema": {
+        "type": "securitylevel",
+        "system": "security"
+      }
+    },
+    {
+      "id": "attachment",
+      "key": "attachment",
+      "name": "Attachment",
+      "custom": false,
+      "orderable": true,
+      "navigable": false,
+      "searchable": true,
+      "clauseNames": [
+        "attachments"
+      ],
+      "schema": {
+        "type": "array",
+        "items": "attachment",
+        "system": "attachment"
+      }
+    },
+    {
+      "id": "customfield_10760",
+      "key": "customfield_10760",
+      "name": "Effort",
+      "untranslatedName": "Effort",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Effort[Rating]",
+        "cf[10760]",
+        "Effort"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10760
+      }
+    },
+    {
+      "id": "customfield_10761",
+      "key": "customfield_10761",
+      "name": "Idea short description",
+      "untranslatedName": "Idea short description",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Idea short description",
+        "Idea short description[Short text]",
+        "cf[10761]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+        "customId": 10761
+      }
+    },
+    {
+      "id": "customfield_10762",
+      "key": "customfield_10762",
+      "name": "Confidence",
+      "untranslatedName": "Confidence",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10762]",
+        "Confidence",
+        "Confidence[Slider]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:slider",
+        "customId": 10762
+      }
+    },
+    {
+      "id": "customfield_10400",
+      "key": "customfield_10400",
+      "name": "Documents",
+      "untranslatedName": "Documents",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10400]",
+        "Documents[URL Field]",
+        "Documents"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10182"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:url",
+        "customId": 10400
+      }
+    },
+    {
+      "id": "customfield_10763",
+      "key": "customfield_10763",
+      "name": "Documents",
+      "untranslatedName": "Documents",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10763]",
+        "Documents[URL Field]",
+        "Documents"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:url",
+        "customId": 10763
+      }
+    },
+    {
+      "id": "customfield_10753",
+      "key": "customfield_10753",
+      "name": "Customer segments",
+      "untranslatedName": "Customer segments",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Customer segments[Checkboxes]",
+        "Customer segments",
+        "cf[10753]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "array",
+        "items": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+        "customId": 10753
+      }
+    },
+    {
+      "id": "customfield_10754",
+      "key": "customfield_10754",
+      "name": "Spec ready",
+      "untranslatedName": "Spec ready",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Spec ready[Checkbox]",
+        "Spec ready",
+        "cf[10754]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10754
+      }
+    },
+    {
+      "id": "customfield_10755",
+      "key": "customfield_10755",
+      "name": "Designs ready",
+      "untranslatedName": "Designs ready",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Designs ready[Checkbox]",
+        "cf[10755]",
+        "Designs ready"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:boolean",
+        "customId": 10755
+      }
+    },
+    {
+      "id": "customfield_10756",
+      "key": "customfield_10756",
+      "name": "Project start",
+      "untranslatedName": "Project start",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Project start[Interval]",
+        "cf[10756]",
+        "Project start"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10756
+      }
+    },
+    {
+      "id": "customfield_10757",
+      "key": "customfield_10757",
+      "name": "Project target",
+      "untranslatedName": "Project target",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Project target[Interval]",
+        "cf[10757]",
+        "Project target"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "string",
+        "custom": "jira.polaris:interval",
+        "customId": 10757
+      }
+    },
+    {
+      "id": "customfield_10758",
+      "key": "customfield_10758",
+      "name": "Category",
+      "untranslatedName": "Category",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "Category[Dropdown]",
+        "cf[10758]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10758
+      }
+    },
+    {
+      "id": "customfield_10759",
+      "key": "customfield_10759",
+      "name": "Value",
+      "untranslatedName": "Value",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10759]",
+        "Value",
+        "Value[Rating]"
+      ],
+      "scope": {
+        "type": "PROJECT",
+        "project": {
+          "id": "10314"
+        }
+      },
+      "schema": {
+        "type": "number",
+        "custom": "jira.polaris:rating",
+        "customId": 10759
+      }
+    },
+    {
+      "id": "customfield_10638",
+      "key": "customfield_10638",
+      "name": "Bug Type",
+      "untranslatedName": "Bug Type",
+      "custom": true,
+      "orderable": true,
+      "navigable": true,
+      "searchable": true,
+      "clauseNames": [
+        "cf[10638]",
+        "Bug Type[Dropdown]",
+        "Bug Type"
+      ],
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10638
+      }
+    }
+  ]
+}

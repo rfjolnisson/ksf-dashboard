@@ -1,0 +1,6 @@
+{
+  "fetched_at": "20251106_094626",
+  "total_issues": 0,
+  "jql": "project=KSF ORDER BY created DESC",
+  "issues": []
+}
