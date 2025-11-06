@@ -678,12 +678,23 @@ with col2:
 st.markdown("---")
 st.markdown("## 🔎 Issue List (Grouped by Root Cause)")
 
-# Filter to show issues grouped
-cluster_filter = st.selectbox(
-    "View issues from cluster:",
-    ["All Issues", "Modify/Transfer (10)", "KTAPI Integration (5)", "SOQL Limits (3)", 
-     "Data Persistence (7)", "Booking Wizard (5)", "Payments (11)", "UX Improvements (35+)"]
-)
+col1, col2 = st.columns([2, 1])
+
+with col1:
+    # Filter to show issues grouped
+    cluster_filter = st.selectbox(
+        "View issues from cluster:",
+        ["All Issues", "Modify/Transfer (10)", "KTAPI Integration (5)", "SOQL Limits (3)", 
+         "Data Persistence (7)", "Booking Wizard (5)", "Payments (11)", "UX Improvements (35+)"]
+    )
+
+with col2:
+    # Team filter
+    team_filter = st.selectbox(
+        "Filter by Team:",
+        ["All Teams", "Kaptio", "Tauck"],
+        index=1  # Default to Kaptio
+    )
 
 # Map to issue keys
 cluster_mapping = {
@@ -695,15 +706,22 @@ cluster_mapping = {
     "Payments (11)": ["KSF-49", "KSF-53", "KSF-61", "KSF-62", "KSF-64", "KSF-65", "KSF-70", "KSF-72", "KSF-75", "KSF-105", "KSF-107"],
 }
 
+# Apply filters
+filtered_df = df.copy()
+
 if cluster_filter != "All Issues":
     keys = cluster_mapping.get(cluster_filter, [])
-    filtered_df = df[df['key'].isin(keys)]
-else:
-    filtered_df = df
+    filtered_df = filtered_df[filtered_df['key'].isin(keys)]
+
+if team_filter != "All Teams":
+    filtered_df = filtered_df[filtered_df['team'] == team_filter]
+
+# Show filtered count
+st.info(f"Showing {len(filtered_df)} of {len(df)} issues | Team: {team_filter} | Cluster: {cluster_filter}")
 
 # Show table
 st.dataframe(
-    filtered_df[['key', 'summary', 'issue_type', 'reporter']],
+    filtered_df[['key', 'summary', 'issue_type', 'team', 'assignee', 'reporter']],
     use_container_width=True,
     hide_index=True
 )

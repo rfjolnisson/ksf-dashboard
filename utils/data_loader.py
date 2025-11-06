@@ -46,6 +46,21 @@ def load_ksf_issues(json_file: str = 'ksf_issues_export.json') -> pd.DataFrame:
         description_raw = fields.get('description', '')
         description = extract_text_from_adf(description_raw)
         
+        # Determine team based on issue key and assignee
+        assignee_name = fields.get('assignee', {}).get('displayName', 'Unassigned') if fields.get('assignee') else 'Unassigned'
+        
+        # Derive team
+        if key.startswith('KAPI-'):
+            team = 'Kaptio'
+        elif assignee_name == 'Jon Vignir Gudnason':
+            team = 'Kaptio'
+        elif 'KTAPI' in fields.get('labels', []):
+            team = 'Kaptio'
+        elif 'SOQL' in fields.get('labels', []) or 'LWC-Error' in fields.get('labels', []):
+            team = 'Kaptio'
+        else:
+            team = 'Tauck'
+        
         # Build row
         row = {
             'key': key,
@@ -53,8 +68,9 @@ def load_ksf_issues(json_file: str = 'ksf_issues_export.json') -> pd.DataFrame:
             'issue_type': fields.get('issuetype', {}).get('name', 'Unknown'),
             'status': fields.get('status', {}).get('name', 'Unknown'),
             'priority': fields.get('priority', {}).get('name', 'Undefined') if fields.get('priority') else 'Undefined',
-            'assignee': fields.get('assignee', {}).get('displayName', 'Unassigned') if fields.get('assignee') else 'Unassigned',
+            'assignee': assignee_name,
             'reporter': fields.get('reporter', {}).get('displayName', 'Unknown') if fields.get('reporter') else 'Unknown',
+            'team': team,
             'created': fields.get('created', ''),
             'updated': fields.get('updated', ''),
             'resolved': fields.get('resolutiondate', ''),
